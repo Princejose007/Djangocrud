@@ -1,0 +1,7 @@
+<h2>Delect Development</h2>
+<p>Are you sure you want to delect {{product.name}}</p>
+<form method="post">
+    {% csrf_token %}
+    <button type="submit">Yes, Delect</button>
+    </form>
+    <a href="{% url 'store' %}">cancel</a>
